@@ -11,21 +11,70 @@ Microsite preorder Ramadan takjil/catering dengan alur buyer + seller lengkap: k
 - Supabase SQL schema + seed untuk rollout database
 - Vitest + Playwright + ESLint + Prettier
 
-## Quick Start
+## Menjalankan Secara Lokal (Localhost)
+
+> Petunjuk ini sudah diuji di Windows (PowerShell) dan memastikan aplikasi berjalan di `http://localhost:3000`.
+
+### 1) Persyaratan (Prerequisites)
+
+- **Node.js** v20.x (disarankan). Bisa cek dengan:
+  ```bash
+  node -v
+  ```
+- **npm** (biasanya sudah terpasang dengan Node.js):
+  ```bash
+  npm -v
+  ```
+
+> Jika belum terpasang, silakan unduh dari https://nodejs.org/.
+
+### 2) Clone repository & masuk ke folder
+
+```bash
+git clone <repo-url>
+cd berkah-preorder
+```
+
+> Ganti `<repo-url>` dengan URL GitHub/remote Anda.
+
+### 3) Install dependencies
 
 ```bash
 npm install
+```
+
+### 4) (Opsional) Siapkan environment variables
+
+File `.env` tidak wajib karena aplikasi sudah punya nilai default, namun Anda dapat membuat salinan dari template (jika tersedia) untuk menyesuaikan konfigurasi.
+
+```bash
+copy .env.example .env
+```
+
+> Jika `copy` gagal karena `.env.example` tidak ada, abaikan langkah ini.
+
+### 5) Jalankan server lokal (dev)
+
+```bash
 npm run dev:demo
 ```
 
-App berjalan di `http://localhost:3000`.
+- Perintah `dev:demo` akan me-reset demo data ke kondisi bersih lalu menjalankan server.
+- Tunggu hingga output menunjukkan `Local: http://localhost:3000`.
 
-Admin demo:
+### 6) Buka aplikasi di browser
+
+Akses:
+
+- Aplikasi publik: `http://localhost:3000`
+- Admin dashboard: `http://localhost:3000/admin`
+
+### 7) Login admin demo
 
 - Email: `admin@berkahpreorder.local`
 - Password: `Berkah123`
 
-Perintah `npm run dev:demo` akan me-reset demo data lalu menyalakan dev server, jadi seluruh buyer/seller flow langsung bisa dicoba dari kondisi bersih.
+---
 
 ## Quality Gates
 
@@ -40,7 +89,7 @@ npm run e2e
 
 ### Environment variables
 
-Gunakan `.env.example` sebagai baseline.
+Jika tersedia, gunakan `.env.example` sebagai baseline. Aplikasi juga bisa berjalan tanpa file `.env` karena sudah ada nilai default yang disediakan.
 
 | Variable                    | Required             | Default                          | Keterangan                       |
 | --------------------------- | -------------------- | -------------------------------- | -------------------------------- |
