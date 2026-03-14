@@ -1,0 +1,16 @@
+[
+  {
+    "token": "807c772e-934d-43d9-a5de-dd8e80451c0e",
+    "prompt": "Berapa hasil 6 - 6?",
+    "expectedAnswer": "0",
+    "createdAt": 1772860981265,
+    "expiresAt": 1772861581265
+  },
+  {
+    "token": "250a441f-f560-4d77-885f-d8b9910734ad",
+    "prompt": "Berapa hasil 4 + 3?",
+    "expectedAnswer": "7",
+    "createdAt": 1772861435821,
+    "expiresAt": 1772862035821
+  }
+]
